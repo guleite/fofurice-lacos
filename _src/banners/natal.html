@@ -1,0 +1,113 @@
+<!doctype html>
+<!-- Arte do banner de Natal. Renderizar em 1920 × 720 (computador) e 800 × 1000 (celular): ver _src/banners/render.sh -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito+Sans:wght@400;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --cream: #FFF6EE; --ink: #3A2A33; --ink2: #6E5A63; --red: #B8233A; --red2: #9B1B30; --green: #2E6A4E; --gold: #D6A13F; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; }
+  body { background: var(--cream); color: var(--ink); font-family: 'Nunito Sans', sans-serif; position: relative; }
+  .ph { position: absolute; overflow: hidden; border-radius: 30px; background: #ddd; }
+  .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .varal { position: absolute; left: 0; top: 0; overflow: visible; }
+  .spark { position: absolute; color: var(--gold); }
+  .t-note { font: 600 44px/1 'Caveat', cursive; color: var(--green); display: flex; align-items: center; gap: 12px; }
+  .t-note::before { content: ""; width: 46px; height: 2px; background: currentColor; border-radius: 2px; }
+  h1 { font: 700 64px/1.08 'Quicksand', sans-serif; letter-spacing: -.015em; }
+  h1 em { font-style: normal; color: var(--red); }
+  .t-p { font-size: 25px; line-height: 1.5; color: var(--ink2); }
+  .cta { display: inline-flex; align-items: center; gap: 14px; height: 68px; padding: 0 34px; border-radius: 999px; background: var(--red); color: #fff; font: 700 24px 'Quicksand', sans-serif; }
+  .cta svg { width: 26px; height: 26px; }
+  .tags { display: flex; gap: 12px; }
+  .tags span { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 18px; border-radius: 999px; border: 1.5px solid #EAD8CB; background: #fff; font: 700 17px 'Quicksand', sans-serif; color: var(--ink); }
+  .tags i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+  .stamp { position: absolute; width: 190px; height: 190px; }
+  .txt { position: absolute; display: grid; gap: 26px; justify-items: start; }
+
+  /* computador 1920 × 720 */
+  .txt { left: 150px; top: 172px; width: 840px; gap: 24px; }
+  .ph--a { left: 990px; top: 64px; width: 470px; height: 592px; }
+  .ph--b { left: 1490px; top: 64px; width: 300px; height: 280px; }
+  .ph--c { left: 1490px; top: 374px; width: 300px; height: 282px; }
+  .stamp { left: 900px; top: 470px; }
+
+  /* celular 800 × 1000 */
+  @media (max-width: 1000px) {
+    .txt { left: 56px; top: 150px; width: 690px; gap: 20px; }
+    h1 { font-size: 60px; }
+    .t-note { font-size: 40px; }
+    .t-p { font-size: 26px; }
+    .cta { height: 70px; font-size: 26px; padding: 0 34px; }
+    .tags { display: none; }
+    .ph--a { left: 56px; top: 560px; width: 400px; height: 400px; }
+    .ph--b { left: 480px; top: 560px; width: 264px; height: 188px; }
+    .ph--c { left: 480px; top: 772px; width: 264px; height: 188px; }
+    .stamp { left: 590px; top: 414px; width: 156px; height: 156px; }
+  }
+</style>
+</head>
+<body>
+  <svg class="varal" id="varal" width="100%" height="260" aria-hidden="true"></svg>
+
+  <div class="txt">
+    <p class="t-note">Natal Fofurice</p>
+    <h1>O primeiro Natal dela<br>pede um <em>laço de veludo</em></h1>
+    <p class="t-p">Veludo em 8 cores, tiara de rena e laço listrado,<br>feitos à mão um a um, aqui em Brasília.</p>
+    <span class="cta">Ver coleção de Natal <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <p class="tags"><span><i style="background:#C21F32"></i>Vermelho</span><span><i style="background:#2E6A4E"></i>Verde</span><span><i style="background:#F1E6D2;box-shadow:inset 0 0 0 1px #d9c8ad"></i>Off-white</span></p>
+  </div>
+
+  <div class="ph ph--a"><img src="../../_fontes/ig/DgN_KBXCZ47.jpg" style="object-position: 40% 50%" alt=""></div>
+  <div class="ph ph--b"><img src="../../_fontes/ig/DgN-GWoico0.jpg" style="object-position: 50% 30%" alt=""></div>
+  <div class="ph ph--c"><img src="../../_fontes/ig/DTTNNL9D_uR.jpg" style="object-position: 50% 42%" alt=""></div>
+
+  <!-- selo costurado -->
+  <svg class="stamp" viewBox="0 0 200 200" aria-hidden="true">
+    <defs><path id="ring" d="M100 100m-70 0a70 70 0 1 1 140 0a70 70 0 1 1-140 0"/></defs>
+    <circle cx="100" cy="100" r="96" fill="#FFF6EE"/>
+    <circle cx="100" cy="100" r="88" fill="none" stroke="#B8233A" stroke-width="2" stroke-dasharray="7 6"/>
+    <text font-family="Quicksand" font-weight="700" font-size="17" letter-spacing="3.2" fill="#3A2A33"><textPath href="#ring" startOffset="0">FEITO À MÃO · BRASÍLIA · DESDE 2013 ·</textPath></text>
+    <g transform="translate(100 104)">
+      <path d="M-2 -2C-14 -22-40-28-42-12s24 20 40 10zM2 -2c12-20 38-26 40-10s-24 20-40 10z" fill="#B8233A"/>
+      <path d="M-3 2c-5 12-12 21-20 27l11 2 3 7c6-11 9-23 9-34zM3 2c5 12 12 21 20 27l-11 2-3 7c-6-11-9-23-9-34z" fill="#9B1B30"/>
+      <circle r="6" fill="#9B1B30"/>
+    </g>
+  </svg>
+
+  <script>
+    // varal: fio com lacinhos, estrelas e bolinhas penduradas
+    const svg = document.getElementById('varal');
+    const W = innerWidth, mob = W < 1000;
+    const x2 = mob ? W : 960, y0 = mob ? 26 : 22, y2 = mob ? 26 : 64, sag = mob ? 38 : 42;
+    const d = `M-10 ${y0} Q ${x2 / 2} ${y0 + sag * 2} ${x2 + 10} ${y2}`;
+    const NS = 'http://www.w3.org/2000/svg';
+    const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+    const path = el('path', { d, fill: 'none', stroke: '#C9A27A', 'stroke-width': 2 });
+    svg.appendChild(path);
+    const L = path.getTotalLength();
+    const items = mob ? 7 : 8;
+    const bow = (c, c2) => `<path d="M0 0C-8 -13-26-17-27-7s15 13 27 7zM0 0c8-13 26-17 27-7s-15 13-27 7z" fill="${c}"/><path d="M-2 3c-3 8-8 14-13 18l7 1 2 5c4-7 6-15 6-24zM2 3c3 8 8 14 13 18l-7 1-2 5c-4-7-6-15-6-24z" fill="${c2}"/><circle r="4.5" fill="${c2}"/>`;
+    const star = c => `<path d="M0-15C2-4 4-2 15 0 4 2 2 4 0 15-2 4-4 2-15 0-4-2-2-4 0-15z" fill="${c}"/>`;
+    const ball = c => `<circle r="11" fill="${c}"/><circle cx="-4" cy="-4" r="3" fill="#fff" opacity=".45"/>`;
+    const kinds = [
+      () => bow('#C21F32', '#9B1B30'), () => star('#D6A13F'), () => bow('#2E6A4E', '#24563F'), () => ball('#C21F32'),
+      () => bow('#F1E6D2', '#DCCBB0'), () => star('#D6A13F'), () => bow('#C21F32', '#9B1B30'), () => ball('#2E6A4E'),
+    ];
+    for (let i = 0; i < items; i++) {
+      const p = path.getPointAtLength(L * (i + 0.6) / (items + 0.2));
+      const len = [26, 44, 30, 52, 28, 40, 34, 48][i % 8];
+      svg.appendChild(el('line', { x1: p.x, y1: p.y, x2: p.x, y2: p.y + len, stroke: '#C9A27A', 'stroke-width': 1.5 }));
+      const g = el('g', { transform: `translate(${p.x} ${p.y + len + 10}) rotate(${[-6, 0, 5, 0, -4, 0, 6, 0][i % 8]})` });
+      g.innerHTML = kinds[i % kinds.length]();
+      svg.appendChild(g);
+    }
+    // brilhos soltos
+    const sparks = mob ? [[700, 150, 22], [36, 600, 16], [480, 494, 15]] : [[860, 170, 24], [120, 600, 18], [700, 640, 14], [1860, 680, 18]];
+    const glow = el('svg', { width: W, height: innerHeight, style: 'position:absolute;inset:0;pointer-events:none' });
+    sparks.forEach(([x, y, s]) => { const g = el('g', { transform: `translate(${x} ${y}) scale(${s / 15})`, opacity: .9 }); g.innerHTML = star('#D6A13F'); glow.appendChild(g); });
+    document.body.appendChild(glow);
+  </script>
+</body>
+</html>

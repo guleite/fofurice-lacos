@@ -1,0 +1,271 @@
+<!--@include head title="Fofurice Laços · laços feitos à mão em Brasília" desc="Laços, faixinhas e tiaras feitos à mão em Brasília desde 2013. Do micro lacinho para recém-nascida ao laço de veludo para mãe e filha." -->
+<body class="pg-home">
+<!--@include sprite-->
+<!--@include header-->
+
+<main id="conteudo">
+
+  <!-- 1. Banner rotativo: 2 slides só de imagem (o texto vem desenhado na arte; fontes em _src/banners) -->
+  <section class="hero" aria-roledescription="carrossel" aria-label="Destaques" data-ns="Banner rotativo (Slideshow) · 2 slides só de imagem: arte do computador 1920 × 720 + arte do celular 800 × 1000, cada um com link">
+    <h1 class="sr-only">Fofurice Laços: laços, faixinhas e tiaras feitos à mão em Brasília</h1>
+    <div class="hero__track">
+      <div class="slide is-on" role="group" aria-roledescription="slide" aria-label="1 de 2">
+        <a href="categoria.html#cat=natal">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/img/banner-natal-m.jpg" width="800" height="1000">
+            <img src="assets/img/banner-natal.jpg" alt="Natal Fofurice: o primeiro Natal dela pede um laço de veludo. Laços de veludo em 8 cores, tiara de rena e laço listrado, feitos à mão em Brasília. Ver coleção de Natal" width="1920" height="720" fetchpriority="high">
+          </picture>
+        </a>
+      </div>
+      <div class="slide" role="group" aria-roledescription="slide" aria-label="2 de 2">
+        <a href="categoria.html#idade=m,g">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/img/banner-meninas-m.jpg" width="800" height="1000">
+            <img src="assets/img/banner-meninas.jpg" alt="Laços para meninas: toda menina tem a sua cor favorita. Boutique, cauda longa e escolares em mais de 20 cores, do lacinho de 3,5 cm ao laço de 13 cm. Ver laços para meninas" width="1920" height="720" loading="lazy">
+          </picture>
+        </a>
+      </div>
+    </div>
+    <div class="hero__ctrl">
+      <button class="round-btn hero__arrow hero__arrow--prev" type="button" aria-label="Slide anterior" data-hero-prev><svg><use href="#i-left"/></svg></button>
+      <div class="hero__dots" role="tablist" aria-label="Escolher slide">
+        <button type="button" role="tab" aria-selected="true" aria-label="Slide 1: Natal"></button>
+        <button type="button" role="tab" aria-selected="false" aria-label="Slide 2: Laços para meninas"></button>
+      </div>
+      <button class="round-btn hero__arrow hero__arrow--next" type="button" aria-label="Próximo slide" data-hero-next><svg><use href="#i-right"/></svg></button>
+    </div>
+  </section>
+
+  <!-- 2. Ícone com texto -->
+  <section class="perks" data-ns="Ícone com texto · 4 itens com ícone próprio">
+    <ul class="wrap perks__list">
+      <li><svg><use href="#i-hand"/></svg><div><b>Feito à mão em Brasília</b><span>Desde 2013, um laço de cada vez</span></div></li>
+      <li><svg><use href="#i-truck"/></svg><div><b>Para todo o Brasil</b><span>Retirada grátis em Brasília</span></div></li>
+      <li><svg><use href="#i-swap"/></svg><div><b>Troca sem complicação</b><span>Errou a cor ou o tamanho? A gente troca</span></div></li>
+      <li><svg><use href="#i-card"/></svg><div><b>5% off no Pix</b><span>ou até 3x sem juros no cartão</span></div></li>
+    </ul>
+  </section>
+
+  <!-- 3. Banners em grade: compre por idade -->
+  <section class="sec" data-ns="Banners · grade de 4 blocos (Imagem + Título + Texto), cada um com link para a categoria">
+    <div class="wrap">
+      <header class="sec__head">
+        <div><p class="eyebrow">Compre por fase</p><h2 class="sec__title">Um laço para cada fase</h2></div>
+        <p class="sec__lead">Do primeiro fio de cabelo ao primeiro dia de aula.</p>
+      </header>
+      <div class="ages">
+        <a class="age" href="categoria.html#idade=r">
+          <img src="assets/img/idade-recem-nascida.jpg" alt="Bebê dormindo na cadeirinha com um lacinho azul de colar" width="600" height="750" loading="lazy">
+          <span class="age__tag" style="--tag:var(--ceu)">0 a 6 meses</span>
+          <b class="age__t">Recém-nascida</b>
+          <span class="age__d">Laço de colar, micro lacinhos e faixinha de nylon</span>
+        </a>
+        <a class="age" href="categoria.html#idade=b">
+          <img src="assets/img/idade-bebe.jpg" alt="Bebê de vestido rosé usando turbante com laço off-white" width="600" height="750" loading="lazy">
+          <span class="age__tag" style="--tag:var(--rosa)">6 meses a 2 anos</span>
+          <b class="age__t">Bebê</b>
+          <span class="age__d">Faixinhas macias e laços pequenos no bico de pato</span>
+        </a>
+        <a class="age" href="categoria.html#idade=m,g">
+          <img src="assets/img/idade-menina.jpg" alt="Menina fantasiada de princesa com tiara de trança" width="600" height="750" loading="lazy">
+          <span class="age__tag" style="--tag:var(--lilas)">3 anos ou mais</span>
+          <b class="age__t">Menina</b>
+          <span class="age__d">Laços boutique, escolares e tiaras temáticas</span>
+        </a>
+        <a class="age" href="categoria.html#idade=mae">
+          <img src="assets/img/idade-mae-filha.jpg" alt="Laços de veludo verde e azul com cauda longa" width="600" height="750" loading="lazy">
+          <span class="age__tag" style="--tag:var(--mel)">mãe e filha</span>
+          <b class="age__t">Tal mãe, tal filha</b>
+          <span class="age__d">O mesmo veludo em dois tamanhos, para usar junto</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Produtos em destaque -->
+  <section class="sec sec--tint" data-ns="Produtos em destaque (Grade) · seleção manual ou mais vendidos">
+    <div class="wrap">
+      <header class="sec__head">
+        <div><p class="eyebrow">Mais vendidos da semana</p><h2 class="sec__title">Os queridinhos</h2></div>
+        <a class="link-arrow" href="categoria.html">Ver todos os laços</a>
+      </header>
+      <div class="grid-cards">
+        <!--@cards veludo,faixinha,micro,boutique,cauda,potinho,rena,escolar-->
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Banners pequenos: escolha pela cor -->
+  <section class="sec colors" data-ns="Banners · carrossel de imagens redondas, cada cor leva à busca filtrada por cor">
+    <div class="wrap">
+      <header class="sec__head sec__head--center">
+        <div><p class="eyebrow">Coleção Veludo</p><h2 class="sec__title">Escolha pela cor</h2></div>
+      </header>
+      <ul class="swatches">
+        <li><a href="produto.html#cor-offwhite"><img src="assets/img/cor/offwhite.jpg" alt="" width="120" height="120" loading="lazy"><span>Off-white</span></a></li>
+        <li><a href="produto.html#cor-chocolate"><img src="assets/img/cor/chocolate.jpg" alt="" width="120" height="120" loading="lazy"><span>Chocolate</span></a></li>
+        <li><a href="produto.html#cor-caramelo"><img src="assets/img/cor/caramelo.jpg" alt="" width="120" height="120" loading="lazy"><span>Caramelo</span></a></li>
+        <li><a href="produto.html#cor-preto"><img src="assets/img/cor/preto.jpg" alt="" width="120" height="120" loading="lazy"><span>Preto</span></a></li>
+        <li><a href="produto.html#cor-vermelho"><img src="assets/img/cor/vermelho.jpg" alt="" width="120" height="120" loading="lazy"><span>Vermelho</span></a></li>
+        <li><a href="produto.html#cor-verde"><img src="assets/img/cor/verde.jpg" alt="" width="120" height="120" loading="lazy"><span>Verde</span></a></li>
+        <li><a href="produto.html#cor-azul-bebe"><img src="assets/img/cor/azul-bebe.jpg" alt="" width="120" height="120" loading="lazy"><span>Azul bebê</span></a></li>
+        <li><a href="produto.html#cor-rosa"><img src="assets/img/cor/rosa.jpg" alt="" width="120" height="120" loading="lazy"><span>Rosa</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Produto em destaque -->
+  <section class="sec sec--tint" data-ns="Produto em destaque · um produto com variações e botão de compra">
+    <div class="wrap feat">
+      <div class="feat__media">
+        <img src="assets/img/hero-potinho.jpg" alt="Potinhos de acrílico com etiqueta Fofurice e mini laços coloridos" width="1100" height="1100" loading="lazy">
+      </div>
+      <div class="feat__info" data-feat>
+        <p class="eyebrow">Presente pronto</p>
+        <h2 class="feat__title">Potinho Presente com mini laços</h2>
+        <p class="feat__p">Mini laços de gorgurão num potinho de acrílico com a etiqueta Fofurice. Chega pronto para entregar, sem precisar embrulhar.</p>
+        <div class="opt">
+          <p class="opt__label"><span>Tons: <b data-feat-tone>Pastel</b></span></p>
+          <div class="opt__row" role="radiogroup" aria-label="Tons">
+            <button type="button" class="pill is-on" role="radio" aria-checked="true" data-tone="Pastel">Pastel</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-tone="Vibrante">Vibrante</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-tone="Natal">Natal</button>
+          </div>
+        </div>
+        <div class="opt">
+          <p class="opt__label"><span>Quantidade de laços</span></p>
+          <div class="opt__row" role="radiogroup" aria-label="Quantidade de laços">
+            <button type="button" class="pill is-on" role="radio" aria-checked="true" data-qty="6" data-price="69.90">6 laços</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-qty="10" data-price="104.90">10 laços</button>
+            <button type="button" class="pill" role="radio" aria-checked="false" data-qty="20" data-price="189.90">20 · lembrancinhas</button>
+          </div>
+        </div>
+        <p class="price-line"><b data-feat-price>R$ 69,90</b> <span class="muted" data-feat-unit>R$ 11,65 por laço</span></p>
+        <button class="btn btn--primary" type="button" data-feat-add>Adicionar à sacola</button>
+        <p class="feat__small"><svg><use href="#i-gift"/></svg> Quer um cartão escrito à mão? Escreva a mensagem no campo de observações do pedido.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Imagem com texto: régua de tamanhos -->
+  <section class="sec regua" id="regua" data-ns="Imagem com texto · a régua é uma imagem (desktop e celular); o mesmo link vai no campo Guia de tamanhos do produto">
+    <div class="wrap regua__grid">
+      <div class="regua__text">
+        <p class="eyebrow">Guia de tamanhos</p>
+        <h2 class="sec__title">Régua de fofura</h2>
+        <p class="sec__lead">Todos os laços desenhados na mesma escala. Escolha pela idade e pelo tanto de cabelo que ela tem.</p>
+        <ol class="regua__legend">
+          <li style="--c:#E27FA9"><b>3,5 cm</b><span>Micro lacinho · 0 a 6 meses, de colar ou hairclip</span></li>
+          <li style="--c:#A98BDC"><b>6 cm</b><span>Pequeno · 6 meses a 2 anos</span></li>
+          <li style="--c:#4FA07C"><b>8 cm</b><span>Médio · 2 a 5 anos</span></li>
+          <li style="--c:#E3A72C"><b>11 cm</b><span>Boutique · a partir de 4 anos</span></li>
+          <li style="--c:#6AAEDC"><b>13 cm</b><span>Cauda longa · meninas maiores e mães</span></li>
+        </ol>
+      </div>
+      <figure class="regua__fig">
+        <!--@ruler-->
+        <figcaption>Medida de ponta a ponta do laço, sem contar a cauda.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 8. Imagem com texto: a marca -->
+  <section class="sec story" data-ns="Imagem com texto · foto à esquerda, blocos Título, Texto e Botão">
+    <div class="wrap story__grid">
+      <div class="story__media">
+        <img src="assets/img/atelie.jpg" alt="Mesa de trabalho com faixinhas de nylon, rolos de fita, tesoura e isqueiro para selar as pontas" width="720" height="900" loading="lazy">
+      </div>
+      <div class="story__text">
+        <p class="note">feito à mão desde 2013</p>
+        <h2 class="sec__title">Cada laço passa pelas mãos da Gabi</h2>
+        <p>A Fofurice nasceu em Brasília, na mesa de costura da Gabi Oliveira. Ela escolhe a fita, corta, monta e sela as pontas de cada peça, uma por uma, para o laço ficar firme no cabelo fino e macio na cabeça da bebê.</p>
+        <p>Também fazemos encomendas: cores da escola, festa de aniversário, lembrancinhas e laços iguais para irmãs.</p>
+        <div class="dates" aria-label="Agenda de feiras em dezembro">
+          <p class="dates__h">Encontre a gente em dezembro</p>
+          <div class="date"><b>5 e 6</b><span>Feira da Lua<br><small>Gilberto Salomão</small></span></div>
+          <div class="date"><b>18 a 22</b><span>Bsb Mix<br><small>105 do Sudoeste</small></span></div>
+        </div>
+        <a class="btn btn--ghost" href="https://wa.me/5561995542252?text=Ol%C3%A1!%20Queria%20fazer%20uma%20encomenda%20personalizada." target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> Fazer uma encomenda</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Depoimentos -->
+  <section class="sec sec--tint" data-ns="Depoimentos · cada bloco: foto, nome, estrelas, título e citação">
+    <div class="wrap">
+      <header class="sec__head">
+        <div><p class="eyebrow">Elas usam</p><h2 class="sec__title">Quem usa, conta</h2></div>
+        <p class="sec__lead"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span> 4,9 de média em 312 avaliações</p>
+      </header>
+      <div class="quotes">
+        <figure class="quote">
+          <img src="assets/img/idade-recem-nascida.jpg" alt="" width="600" height="750" loading="lazy">
+          <div class="quote__body">
+            <span class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <b class="quote__t">Ficou no lugar o dia todo</b>
+            <blockquote>Ela ainda tem pouquíssimo cabelo e o lacinho de colar ficou firme do passeio até a hora do banho. Delicado e do tamanho certo.</blockquote>
+            <figcaption>Mãe da Laura, 3 meses · Brasília</figcaption>
+          </div>
+        </figure>
+        <figure class="quote">
+          <img src="assets/img/idade-bebe.jpg" alt="" width="600" height="750" loading="lazy">
+          <div class="quote__body">
+            <span class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <b class="quote__t">Virou o acessório das fotos</b>
+            <blockquote>O turbante é macio e não marcou a testa. Comprei o off-white e já voltei para levar o vermelho para o Natal.</blockquote>
+            <figcaption>Mãe da Cecília, 1 ano · Águas Claras</figcaption>
+          </div>
+        </figure>
+        <figure class="quote">
+          <img src="assets/img/idade-menina.jpg" alt="" width="600" height="750" loading="lazy">
+          <div class="quote__body">
+            <span class="stars" aria-label="5 de 5 estrelas"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span>
+            <b class="quote__t">A tiara com trança fez sucesso</b>
+            <blockquote>Ela não quis tirar nem para dormir. Acabamento caprichado e chegou rápido aqui em Goiânia.</blockquote>
+            <figcaption>Mãe da Alice, 5 anos · Goiânia</figcaption>
+          </div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Feed do Instagram -->
+  <section class="sec insta" data-ns="Feed do Instagram · posts carregados automaticamente da conta conectada">
+    <div class="wrap">
+      <header class="sec__head">
+        <div><p class="eyebrow">5,5 mil mães acompanham</p><h2 class="sec__title">@fofuricelacos</h2></div>
+        <a class="link-arrow" href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </header>
+      <div class="insta__grid">
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/veludo-3.jpg" alt="Laços de veludo verde" width="800" height="800" loading="lazy"></a>
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/cores.jpg" alt="Laços de gorgurão em vários tons de rosa" width="800" height="800" loading="lazy"></a>
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/cetim-1.jpg" alt="Laços de cetim perolado em tons pastel" width="800" height="800" loading="lazy"></a>
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/gorgurao-3.jpg" alt="Laços azul royal, verde e vermelho" width="800" height="800" loading="lazy"></a>
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/linho.jpg" alt="Laços de linho lilás e rosa" width="800" height="800" loading="lazy"></a>
+        <a href="https://www.instagram.com/fofuricelacos/" target="_blank" rel="noopener"><img src="assets/img/p/marinheira.jpg" alt="Laço rosa claro estilo marinheira" width="800" height="800" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Newsletter -->
+  <section class="news" data-ns="Newsletter · formulário nativo com blocos Título e Texto">
+    <div class="wrap news__inner">
+      <svg class="news__bow" viewBox="0 0 120 86" aria-hidden="true"><use href="#fl-bow" width="120" height="86"/></svg>
+      <div>
+        <h2 class="news__title">Clube da Fofurice</h2>
+        <p>10% na primeira compra e aviso antes de todo mundo quando chegam cores novas.</p>
+      </div>
+      <form class="news__form" onsubmit="return false" data-news>
+        <label class="sr" for="news-mail">Seu e-mail</label>
+        <input id="news-mail" type="email" placeholder="seu@email.com" required>
+        <button class="btn btn--primary" type="submit">Quero participar</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<!--@include footer-->
+<script src="assets/js/main.js?v=1" defer></script>
+</body>
+</html>

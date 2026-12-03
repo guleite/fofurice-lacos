@@ -1,0 +1,109 @@
+<!--@include head title="Laços · Fofurice Laços" desc="Laços feitos à mão em Brasília: filtre por tamanho, idade, cor, fixação, pacote e preço. Do micro lacinho de 3,5 cm ao laço de cauda longa para a mãe." -->
+<body class="pg-categoria">
+<!--@include sprite-->
+<!--@include header-->
+
+<main id="conteudo" class="plp">
+
+  <!-- Hero de categoria -->
+  <section class="plp-hero wrap wrap--wide" data-ns="Hero de categoria · imagem da categoria, com versão para celular">
+    <picture>
+      <source media="(max-width: 700px)" srcset="assets/img/cat-lacos-m.jpg">
+      <img src="assets/img/cat-lacos.jpg" alt="Lacinhos com brilho em tons pastel presos numa cartela, na mão da Gabi" width="1240" height="344">
+    </picture>
+  </section>
+
+  <!-- Cabeçalho da categoria -->
+  <header class="plp-head wrap wrap--wide" data-ns="Cabeçalho da categoria · caminho, título e descrição">
+    <nav class="crumbs" aria-label="Você está em">
+      <a href="index.html">Início</a><span>/</span><a href="categoria.html" data-crumb-root>Laços</a><span data-crumb-sep hidden>/</span><span aria-current="page" data-crumb-sub hidden></span>
+    </nav>
+    <div class="plp-head__row">
+      <h1 class="plp-head__t" data-plp-title>Laços</h1>
+      <p class="plp-head__d">Feitos à mão em Brasília, do micro lacinho de 3,5 cm para o primeiro fio de cabelo ao laço de cauda longa para usar junto com a mãe.</p>
+    </div>
+  </header>
+
+  <!-- Atalho por tamanho -->
+  <section class="sizes wrap wrap--wide" aria-label="Escolha pelo tamanho" data-ns="Banners · 5 imagens redondas (laços na escala da Régua), cada uma abre o filtro de tamanho">
+    <div class="sizes__head">
+      <p class="sizes__t">Escolha pelo tamanho <span class="sizes__hint">todos desenhados na mesma escala</span></p>
+      <a class="link-arrow" href="index.html#regua">Qual tamanho para cada idade</a>
+    </div>
+    <ul class="sizes__list">
+          <!--@sizes-->
+    </ul>
+  </section>
+
+  <!-- Lista de produtos com filtros -->
+  <section class="plp-body wrap wrap--wide" data-ns="Produtos · filtros na lateral, 4 colunas no computador e 2 no celular, lista de páginas">
+    <div class="filters-scrim" data-filters-close></div>
+    <aside class="filters" id="filtros" aria-label="Filtros" data-ns="Filtros (Loja online › Filtros): variações, preço e campos personalizados">
+      <div class="filters__head">
+        <p class="filters__title">Filtrar</p>
+        <button class="round-btn" type="button" data-filters-close aria-label="Fechar filtros"><svg><use href="#i-close"/></svg></button>
+      </div>
+      <div class="filters__body">
+        <!--@filters-->
+      </div>
+      <div class="filters__foot">
+        <button class="btn btn--ghost" type="button" data-clear>Limpar</button>
+        <button class="btn btn--primary btn--grow" type="button" data-filters-close>Ver <span data-count-btn><!--@total--></span> laços</button>
+      </div>
+    </aside>
+
+    <div class="plp-main">
+      <div class="plp-bar">
+        <button class="plp-bar__filter" type="button" data-filters-open aria-controls="filtros" aria-expanded="false"><svg><use href="#i-filter"/></svg> Filtrar <small data-active-n hidden></small></button>
+        <p class="plp-bar__count" aria-live="polite"><b data-count><!--@total--></b> <span data-count-word>laços</span></p>
+        <label class="plp-sort" data-ns="Ordenar por (nativo)">
+          <span>Ordenar por</span>
+          <select data-sort>
+            <option value="dest">Destaques</option>
+            <option value="sold">Mais vendidos</option>
+            <option value="new">Mais recentes</option>
+            <option value="low">Menor preço</option>
+            <option value="high">Maior preço</option>
+            <option value="az">A a Z</option>
+          </select>
+          <svg><use href="#i-down"/></svg>
+        </label>
+      </div>
+      <ul class="plp-active" data-active hidden></ul>
+
+      <div class="grid-cards plp-grid" data-grid>
+        <!--@listing-->
+      </div>
+
+      <div class="plp-empty" data-empty hidden>
+        <svg viewBox="0 0 100 80" aria-hidden="true"><use href="#bow-out" x="10" y="6" width="80" height="62" style="color:var(--rosa-ink)"/></svg>
+        <p class="plp-empty__t">Nenhum laço com essa combinação</p>
+        <p class="muted">Tire um filtro ou peça do seu jeito: a Gabi faz sob encomenda, na cor e no tamanho que você quiser.</p>
+        <div class="plp-empty__ctas">
+          <button class="btn btn--ghost" type="button" data-clear>Limpar filtros</button>
+          <a class="btn btn--primary" href="https://wa.me/5561995542252?text=Ol%C3%A1!%20Queria%20encomendar%20um%20la%C3%A7o." target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> Encomendar</a>
+        </div>
+      </div>
+
+      <nav class="pager" aria-label="Páginas" data-pager></nav>
+    </div>
+  </section>
+
+  <!-- Encomenda -->
+  <section class="plp-order wrap wrap--wide" data-ns="Imagem com texto · aparece em todas as categorias">
+    <img src="assets/img/atelie.jpg" alt="Mesa de trabalho com fitas de gorgurão, faixinhas e tesoura" width="600" height="600" loading="lazy">
+    <div>
+      <p class="note">não achou a cor?</p>
+      <h2 class="plp-order__t">A gente faz sob encomenda</h2>
+      <p class="muted">Cor da escola, laço igual para irmãs, lembrancinha de aniversário com o nome da festa. Conte o que você imaginou e a Gabi responde com prazo e valor.</p>
+      <a class="btn btn--ghost" href="https://wa.me/5561995542252?text=Ol%C3%A1!%20Queria%20fazer%20uma%20encomenda." target="_blank" rel="noopener"><svg><use href="#i-whats"/></svg> Falar com a Gabi</a>
+    </div>
+  </section>
+
+</main>
+
+<!--@include footer-->
+<script src="assets/js/main.js?v=1" defer></script>
+<script src="assets/js/categoria.js?v=1" defer></script>
+</body>
+</html>

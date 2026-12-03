@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- Arte do banner "Laços para meninas". Renderizar em 1920 × 720 (computador) e 800 × 1000 (celular): ver _src/banners/render.sh -->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Nunito+Sans:wght@400;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #F4EEFC; --ink: #3A2A33; --ink2: #6E5A6B; --fr: #C8416F; --lil: #C2ABEC; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 100%; height: 100%; overflow: hidden; }
+  body { background: var(--bg); color: var(--ink); font-family: 'Nunito Sans', sans-serif; position: relative; }
+
+  /* fita xadrez (vichy) que passa por trás das fotos */
+  .band { position: absolute; background-color: #EDE3FB;
+    background-image: linear-gradient(90deg, rgba(194,171,236,.42) 50%, transparent 50%), linear-gradient(rgba(194,171,236,.42) 50%, transparent 50%);
+    background-size: 44px 44px; }
+  .ph { position: absolute; overflow: hidden; background: #ddd; }
+  .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ph--a { border-radius: 28px; }
+  .ph--b, .ph--c { border-radius: 50%; box-shadow: 0 0 0 10px var(--bg); }
+
+  .t-note { font: 600 44px/1 'Caveat', cursive; color: var(--fr); display: flex; align-items: center; gap: 12px; }
+  .t-note::before { content: ""; width: 46px; height: 2px; background: currentColor; border-radius: 2px; }
+  h1 { font: 700 64px/1.08 'Quicksand', sans-serif; letter-spacing: -.015em; }
+  h1 em { font-style: normal; color: var(--fr); }
+  .t-p { font-size: 25px; line-height: 1.5; color: var(--ink2); }
+  .cores { display: flex; align-items: center; gap: 8px; }
+  .cores svg { width: 50px; height: 42px; }
+  .cores b { font: 600 34px/1 'Caveat', cursive; color: var(--ink2); margin-left: 12px; white-space: nowrap; }
+  .cta { display: inline-flex; align-items: center; gap: 14px; height: 68px; padding: 0 34px; border-radius: 999px; background: var(--fr); color: #fff; font: 700 24px 'Quicksand', sans-serif; }
+  .cta svg { width: 26px; height: 26px; }
+  .txt { position: absolute; display: grid; gap: 24px; justify-items: start; }
+  .spark { position: absolute; }
+
+  /* computador 1920 × 720 */
+  .band { left: 350px; top: 0; width: 300px; height: 720px; }
+  .ph--a { left: 300px; top: 84px; width: 400px; height: 552px; }
+  .ph--b { left: 142px; top: 392px; width: 250px; height: 250px; }
+  .ph--c { left: 622px; top: 96px; width: 220px; height: 220px; }
+  .txt { left: 1010px; top: 120px; width: 800px; }
+
+  /* celular 800 × 1000 */
+  @media (max-width: 1000px) {
+    .band { left: 0; top: 660px; width: 800px; height: 220px; }
+    .ph--a { left: 250px; top: 560px; width: 300px; height: 400px; }
+    .ph--b { left: 52px; top: 690px; width: 220px; height: 220px; }
+    .ph--c { left: 536px; top: 590px; width: 200px; height: 200px; }
+    .txt { left: 56px; top: 64px; width: 690px; gap: 20px; }
+    h1 { font-size: 60px; }
+    .t-note { font-size: 40px; }
+    .t-p { font-size: 26px; }
+    .cores svg { width: 46px; height: 40px; }
+    .cores b { font-size: 32px; }
+    .cta { height: 70px; font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="bow" viewBox="-30 -20 60 50">
+      <path d="M-2 3c-3 8-8 14-13 18l7 1 2 5c4-7 6-15 6-24zM2 3c3 8 8 14 13 18l-7 1-2 5c-4-7-6-15-6-24z" fill="currentColor"/>
+      <path d="M-2 3c-3 8-8 14-13 18l7 1 2 5c4-7 6-15 6-24zM2 3c3 8 8 14 13 18l-7 1-2 5c-4-7-6-15-6-24z" fill="#000" opacity=".16"/>
+      <path d="M0 0C-8 -13-26-17-27-7s15 13 27 7zM0 0c8-13 26-17 27-7s-15 13-27 7z" fill="currentColor"/>
+      <circle r="4.6" fill="currentColor"/><circle r="4.6" fill="#000" opacity=".16"/>
+    </symbol>
+    <symbol id="star" viewBox="-15 -15 30 30"><path d="M0-15C2-4 4-2 15 0 4 2 2 4 0 15-2 4-4 2-15 0-4-2-2-4 0-15z" fill="currentColor"/></symbol>
+  </svg>
+
+  <div class="band"></div>
+  <div class="ph ph--a"><img src="../../_fontes/ig/DSufSZ2jlui.jpg" style="object-position: 50% 58%" alt=""></div>
+  <div class="ph ph--b"><img src="../../_fontes/ig/DJB50sGu2nq.jpg" style="transform: scale(1.18); transform-origin: 56% 46%" alt=""></div>
+  <div class="ph ph--c"><img src="../../_fontes/ig/DbQ0FT3jimW.jpg" style="transform: scale(1.75); transform-origin: 56% 24%" alt=""></div>
+
+  <div class="txt">
+    <p class="t-note">Laços para meninas</p>
+    <h1>Toda menina tem<br>a sua <em>cor favorita</em></h1>
+    <p class="t-p">Boutique, cauda longa e escolares em mais de 20 cores,<br>do lacinho de 3,5 cm ao laço de 13 cm.</p>
+    <p class="cores">
+      <svg style="color:#F3A6C4"><use href="#bow"/></svg>
+      <svg style="color:#C2ABEC"><use href="#bow"/></svg>
+      <svg style="color:#F4CB5C"><use href="#bow"/></svg>
+      <svg style="color:#A9D4F0"><use href="#bow"/></svg>
+      <svg style="color:#8FD3BC"><use href="#bow"/></svg>
+      <svg style="color:#F49A84"><use href="#bow"/></svg>
+      <svg style="color:#C8416F"><use href="#bow"/></svg>
+      <svg style="color:#4A63B5"><use href="#bow"/></svg>
+      <b>e mais de 12 cores</b>
+    </p>
+    <span class="cta">Ver laços para meninas <svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </div>
+
+  <script>
+    // brilhinhos soltos (posições diferentes no computador e no celular)
+    const mob = innerWidth < 1000;
+    const pts = mob ? [[742, 84, 24, '#F4CB5C'], [212, 600, 16, '#C8416F'], [600, 900, 18, '#C2ABEC']]
+                    : [[250, 120, 22, "#F4CB5C"], [780, 410, 18, "#C8416F"], [1820, 110, 22, '#C2ABEC'], [1760, 640, 16, '#F4CB5C']];
+    pts.forEach(([x, y, s, c]) => {
+      const el = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      el.setAttribute('class', 'spark');
+      el.setAttribute('width', s * 2); el.setAttribute('height', s * 2);
+      el.style.cssText = `left:${x - s}px;top:${y - s}px;color:${c}`;
+      el.innerHTML = '<use href="#star"/>';
+      document.body.appendChild(el);
+    });
+  </script>
+</body>
+</html>
